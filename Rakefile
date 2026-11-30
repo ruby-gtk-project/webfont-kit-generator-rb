@@ -171,7 +171,6 @@ rescue LoadError
   end
 end
 
-### TRANSLATION TASKS
 # kettle-jem:freeze
 # Reuses upstream's own `po/` catalogue (24 languages, see po/LINGUAS) under
 # upstream's own gettext domain ("webfontkitgenerator" — po/meson.build's
